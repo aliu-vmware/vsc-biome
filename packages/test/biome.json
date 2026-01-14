@@ -1,0 +1,10 @@
+{
+	"extends": ["@local/config/biome"],
+	"linter": {
+		"rules": {
+			"suspicious": {
+				"useIterableCallbackReturn": "off"
+			}
+		}
+	}
+}
